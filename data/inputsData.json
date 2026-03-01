@@ -1,0 +1,18 @@
+[
+  {
+    "testCaseName": "Positive number",
+    "inputNum": "12",
+    "inputText": "playwright",
+    "inputPassword": "admin",
+    "inputDate": "08082001",
+    "expectedDate": "2001-08-08"
+  },
+  {
+    "testCaseName": "Negative number",
+    "inputNum": "-99",
+    "inputText": "playwright",
+    "inputPassword": "admin",
+    "inputDate": "02272021",
+    "expectedDate": "2021-02-27"
+  }
+]

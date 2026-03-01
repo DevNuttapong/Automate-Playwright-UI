@@ -1,0 +1,14 @@
+[
+  {
+    "testCaseName": "Positive case",
+    "user": "practice",
+    "password": "SuperSecretPassword!",
+    "expected": "You logged into a secure area!"
+  },
+  {
+    "testCaseName": "Negative case",
+    "user": "a",
+    "password": "a",
+    "expected": "Your username is invalid!"
+  }
+]
